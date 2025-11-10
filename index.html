@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Proyecto Desktop First - Diseño Adaptativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="df-header">
+    <div class="df-header__brand">DesktopFirst Demo</div>
+    <nav class="df-header__nav">
+      <a class="df-header__link" href="#home">Inicio</a>
+      <a class="df-header__link" href="#gallery">Galería</a>
+      <a class="df-header__link" href="#cards">Tarjetas</a>
+      <a class="df-header__link" href="#form">Contacto</a>
+    </nav>
+    <button class="df-header__toggle" aria-label="Abrir menú">☰</button>
+  </header>
+
+  <main class="df-main" id="home">
+    <section class="df-hero">
+      <h1 class="df-title">Diseño Desktop First</h1>
+      <p class="df-lead">Ejemplo con media queries usando max-width.</p>
+    </section>
+
+    <section class="df-section" id="gallery">
+      <h2 class="df-subtitle">Galería de Goku</h2>
+      <div class="df-gallery">
+        <img src="https://via.placeholder.com/400x200?text=Goku+1" alt="Goku1" class="df-gallery__img">
+        <img src="https://via.placeholder.com/400x200?text=Goku+2" alt="Goku2" class="df-gallery__img">
+        <img src="https://via.placeholder.com/400x200?text=Goku+3" alt="Goku3" class="df-gallery__img">
+        <img src="https://via.placeholder.com/400x200?text=Goku+4" alt="Goku4" class="df-gallery__img">
+      </div>
+    </section>
+
+    <section class="df-section" id="cards">
+      <h2 class="df-subtitle">Tarjetas</h2>
+      <div class="df-cards">
+        <div class="df-card">
+          <h3 class="df-card__title">Card A</h3>
+          <p class="df-card__text">En escritorio están alineadas, en móvil se apilan.</p>
+        </div>
+        <div class="df-card">
+          <h3 class="df-card__title">Card B</h3>
+          <p class="df-card__text">Adaptación con breakpoints en px (max-width).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="df-section" id="form">
+      <h2 class="df-subtitle">Formulario</h2>
+      <form class="df-form">
+        <div class="df-row">
+          <label>Nombre<input type="text" class="df-input" required></label>
+          <label>Teléfono<input type="tel" class="df-input"></label>
+        </div>
+        <label>Email<input type="email" class="df-input" required></label>
+        <label>Mensaje<textarea class="df-textarea" rows="4"></textarea></label>
+        <button class="df-btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="df-footer">Proyecto Desktop First • Karoll Orduz</footer>
+
+  <script>
+    const toggle = document.querySelector('.df-header__toggle');
+    const nav = document.querySelector('.df-header__nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('df-header__nav--hidden');
+    });
+  </script>
+</body>
+</html>
